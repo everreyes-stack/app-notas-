@@ -23,3 +23,8 @@
 Antes:
 
 ![Lighthouse antes](img/lighthouse-antes.png)
+
+
+Despues:
+
+![Lighthouse despues](img/lighthouse-despues.png)
